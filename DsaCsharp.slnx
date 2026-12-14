@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Dsa.Tests/Dsa.Tests.csproj" />
+  <Project Path="Dsa/Dsa.csproj" />
+</Solution>
